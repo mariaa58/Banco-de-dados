@@ -1,0 +1,17 @@
+{
+    "semestres": [
+        {
+            "numero": 1,
+            "disciplinas": [
+                {
+                    "nome": "Cálculo I",
+                    "mediaFinal": 7.9
+                },
+                {
+                    "nome": "Algoritmo",
+                    "mediaFinal": 9.3
+                }
+            ]
+        }
+    ]
+}

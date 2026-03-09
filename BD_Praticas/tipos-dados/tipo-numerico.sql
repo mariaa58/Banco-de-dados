@@ -1,0 +1,27 @@
+drop table aluno;
+
+create table aluno (
+    matricula char(10) not null,
+    nome varchar(120) not null,
+    nome_social varchar(80),
+    semestre tinyint,
+    creditos_cursados smallint,
+    media_geral decimal(4, 2)
+);
+
+insert into
+    aluno
+values
+    (
+        "202106A6F7", -- matricula
+        "Marlos Pinheiros Borges", -- nome
+        "Marlin", -- nome_social
+        3, -- semestre
+        56, -- creditos_cursados
+        8.7 -- media_geral
+    );
+
+select
+    *
+from
+    aluno;
